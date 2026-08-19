@@ -4,6 +4,12 @@ on:
     types:
       - opened
   workflow_dispatch:
+  push:
+    branches:
+      - master
+      - main
+      - 'dev-*'
+      - 'feat/**'
 jobs:
   deploy:
     runs-on: ubuntu-latest
